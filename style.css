@@ -8,6 +8,10 @@
 
     border: 3px;
 
+    border-radius: 15px;
+
+
+
 }
 
 :root {
@@ -39,6 +43,8 @@
     margin-left: auto;
     width: 80%;
 
+    
+
 }
 
 .middle_container {
@@ -49,6 +55,8 @@
     background-color: palegoldenrod;
 
     padding-bottom: 30px;
+
+    border-radius: 20px;
 
 
 

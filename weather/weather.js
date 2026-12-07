@@ -16,7 +16,8 @@ function getWeather(city) {
     fetch(`${api.base}?q=${city}&appid=${api.key}&units=metric`)
         .then((details) => details.json())
         .then(showWeather)
-        .catch(err => console.error("Error fetching weather:", err));
+        .catch(err => alert("That city likely doesn't exist! \nError: ", err));
+
 }
 
 function showWeather(details) {
