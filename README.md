@@ -1,7 +1,9 @@
 ## Continued Weather App Project :D
 
 **Original Author** [Aptar Hussain](https://github.com/Aptar-Hussain)
+
 **Original Repo Link:** https://github.com/Aptar-Hussain/weather
+
 **Original Demo:** https://weather-zeta-eight-20.vercel.app/
 
 # What is it
