@@ -33,7 +33,7 @@ document.getElementById("submit_button").onclick = async function() {
     if (isRealCity) {
         console.log("city: " + city);
 
-        window.location.href = `./weather/index.html?city=${encodeURIComponent(city)}`;
+        window.location.href = `/weather-website/weather/index.html?city=${encodeURIComponent(city)}`;
     }
     else if (!isRealCity) {
         console.log("not real city")
