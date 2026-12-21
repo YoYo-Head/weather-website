@@ -6,9 +6,9 @@ DONE 1. Make visit github text also clickable to github
 
 scratched that 2. Make the "search ur city..!" disappear when box is clicked
 
-3. Make homepage, where user can immidieatly search up their first city
+DONE 3. Make homepage, where user can immediately search up their first city
 
-4. Make current index.html into a folder of /weather folder
+scratched that 4. Make current index.html into a folder of /weather folder
     - Add tabs where the user can open up their previous city
 
-5. get actual images and reference them instead of using path tag feature
+DONE 5. get actual images and reference them instead of using path tag feature
