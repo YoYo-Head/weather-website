@@ -3,6 +3,19 @@ const api = {
     base: 'https://api.openweathermap.org/data/2.5/weather'
 };
 
+
+
+
+
+const param = new URLSearchParams(window.location.search);
+
+const city = param.get("city");
+
+if (city !== null) {
+    getWeather(city);
+    document.querySelector('.main-weather').style.display = 'block';
+}
+
 const Input = document.getElementById('input');
 
 Input.addEventListener("keypress", (event) => {
@@ -12,11 +25,13 @@ Input.addEventListener("keypress", (event) => {
     }
 });
 
+
+
 function getWeather(city) {
     fetch(`${api.base}?q=${city}&appid=${api.key}&units=metric`)
         .then((details) => details.json())
         .then(showWeather)
-        .catch(err => alert("That city likely doesn't exist! \nError: ", err));
+        .catch(err => alert(`${city} likely doesn't exist! \nError: `, err));
 
 }
 
@@ -34,6 +49,8 @@ function showWeather(details) {
 
     let weatherType = document.getElementById('weather-type');
     weatherType.innerHTML = `☁️ Weather: <strong>${details.weather[0].main}</strong> - ${details.weather[0].description}`;
+
+    console.log("showing")
 
     updateWeatherWithTimezone(details);
 }

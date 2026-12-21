@@ -7,17 +7,40 @@ const api = {
 let city;
 
 
-function getWeather(city) {
-    fetch(`${api.base}?q=${city}&appid=${api.key}&units=metric`)
-        .then((details) => details.json())
-        .catch(err => console.error("That city likely doesn't exist!", err));
+async function getCity(city) {
 
-}
+    try {
+        await axios.get(`${api.base}?q=${city}&appid=${api.key}&units=metric`);
+        console.log("real")
+        return true
+        
+    } 
+    catch (error) {
+        return false
+    }    
+
+};
+
+let isRealCity
 
 document.getElementById("submit_button").onclick = async function() {
     city = document.getElementById("city_text").value;
 
-    getWeather(city);
+    isRealCity = getCity(city);
+
+    
+
+    if (isRealCity) {
+        console.log("city: " + city);
+
+        window.location.href = `/weather/index.html?city=${encodeURIComponent(city)}`;
+    }
+    else if (!isRealCity) {
+        console.log("not real city")
+    }
+    else {
+        console.log("not a boolean :/")
+    }
 
 };
 

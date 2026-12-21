@@ -4,21 +4,28 @@
     <meta charset="UTF-8">
     <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
     <script type="module" src="./script.js" defer></script>
     <title>The Best Weather App</title>
+
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     
     <div class="main_container">
-        <h1 class="title">The Best Weather App!</h1>
+        <h1 class="title metal-mania-regular">The Best Weather App!</h1>
     
-        <div class="middle_container">
-            <h2>Get stats on your city below!</h2>
+        <div class="middle_container ">
+            <h2 class="montserrat-cool">Get stats on your city below!</h2>
 
             <div id="vertical_line"></div>
 
-            <input type="text" class="city_text" id="city_text" placeholder="City Name">
-            <button type="submit" class="submit_button" id="submit_button"> Check the Weather! </button>
+            <input type="text" class="city_text montserrat-cool" id="city_text" placeholder="City Name">
+            <button type="submit" class="submit_button montserrat-cool" id="submit_button"> Check the Weather! </button>
 
 
         </div>
